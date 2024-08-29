@@ -1,6 +1,7 @@
 
 [tocstart]: # (toc start)
 
+  * [29 Aug 2024: UC1604 JLX12864](#29-aug-2024-uc1604-jlx12864)
   * [29 Aug 2024: SSD1363 256x128 OLED](#29-aug-2024-ssd1363-256x128-oled)
   * [27 Aug 2024: ST75161 JLX160160](#27-aug-2024-st75161-jlx160160)
   * [4 Sep 2023: UC1628 256x128 ](#4-sep-2023-uc1628-256x128-)
@@ -71,6 +72,22 @@
   * [3 Dec 2015: SSD1306 Test board](#3-dec-2015-ssd1306-test-board)
 
 [tocend]: # (toc end)
+
+# 29 Aug 2024: UC1604 JLX12864
+
+![img/uc1604_jlx12864_product.jpg](img/uc1604_jlx12864_product.png)
+![img/uc1604_jlx12864_cmd.jpg](img/uc1604_jlx12864_cmd.png)
+
+Another LCD which I received recently: JLX12864G. Support for the UC1604.
+controller will be there with v2.35.x
+
+Usage: 
+* Copy 'sys/rt-thread/examples/uc1604_12864_4wire_hw_spi_example.c' to your bsp directory 'applications/uc1604_12864_4wire_hw_spi_example.c',
+```
+U8G2_UC1604_jlx12864_1_4W_SW_SPI u8g2(U8G2_R0, /* clock=*/ 26, /* data=*/ 28, /* cs=*/ 32, /* dc=*/ 27, /* reset=*/ 33); 
+U8G2_UC1604_jlx12864_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 32, /* dc=*/ 27, /* reset=*/ 33);
+```
+* Command line input 'uc1604_12864_4wire_hw_spi_example', it work.
 
 # 29 Aug 2024: SSD1363 256x128 OLED
 
